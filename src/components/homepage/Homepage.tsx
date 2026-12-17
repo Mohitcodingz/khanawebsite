@@ -1,3 +1,5 @@
+import Context from "../context/Context"
+
 function Homepage() {
     return (
         <>
@@ -9,6 +11,7 @@ function Homepage() {
                     <p className="absolute flex items-center justify-end inset-0  text-white mr-13 text-[19px]">India's finest tiger reserve - book jeep safari, tour packages , and forest lodges.</p>
                 </div>
             </div>
+            <Context />
         </>
     )
 }

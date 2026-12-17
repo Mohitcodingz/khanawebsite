@@ -4,7 +4,7 @@ export default function Navbar() {
     return (
         <>
             <div className="w-full h-auto bg-white text-black flex flex-rows items-center justify-between px-10 py-2 border-b border-b-red-500"  >
-                <img src="src/assets/logo.jpg" alt="logo" className="w-[50px] h-[50px] object-cover" />
+                <img src="src/assets/logo.jpg" alt="logo" className="w-[50px] h-[50px] object-cover rounded-[10px]" />
                 <div className="flex gap-10">
                     <Link to='/' className="hover:text-[#C95F47]">Homepage </Link>
                     <Link to='/safariBooking' className="hover:text-[#C95F47]">Safari Booking </Link>
