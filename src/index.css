@@ -1,1 +1,14 @@
-@import 'tailwindcss'
+@import 'tailwindcss';
+
+
+@font-face {
+    font-family: 'CleanNumbers';
+    src: local('Inter'), local('Segoe UI'), local('Roboto'), local('Helvetica Neue'), local('Arial');
+    unicode-range: U+0030-0039, U+002B, U+002D;
+}
+
+*,
+::before,
+::after {
+    font-family: 'CleanNumbers', 'Playfair Display', Georgia, serif;
+} 

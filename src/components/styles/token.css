@@ -1,0 +1,186 @@
+/* ==========================================================================
+   token.css — Kanha National Park Design Tokens
+   Core palette preserved from design brief + complementary wildlife tones
+   ========================================================================== */
+
+:root {
+    /* ------------------------------------------------------------------------
+     1. CORE COLORS (Preserved as-is from brief)
+     ------------------------------------------------------------------------ */
+    --color-white: #FFFFFF;
+    --color-black: #000000;
+    --color-cream: #EEF0CF;
+    /* Soft sage-cream section surface */
+    --color-gray-border: #D1D5DC;
+    /* Default neutral border */
+    --color-gold: #F0B100;
+    /* Safari gold accent */
+    --color-red: #FB2C36;
+    /* High-energy crimson / CTA hover */
+    --color-terracotta: #C95F47;
+    /* Warm earthy link hover */
+
+    /* ------------------------------------------------------------------------
+     2. COMPLEMENTARY & BLENDING COLORS (Wildlife / Safari harmony)
+     ------------------------------------------------------------------------ */
+    /* Deep Forest Greens — complements #FB2C36 & #C95F47, grounds #EEF0CF */
+    --color-forest-900: #163020;
+    /* Deep canopy green (hero fallback, footer, strong accents) */
+    --color-forest-700: #285238;
+    /* Jungle green (secondary buttons, badges, icons) */
+    --color-forest-100: #E4ECE2;
+    /* Soft sage tint (blends smoothly with #EEF0CF) */
+
+    /* Warm Neutrals — softens pure #000000 / #FFFFFF contrast where needed */
+    --color-surface-subtle: #F8F9F1;
+    /* Light bridge between #FFFFFF and #EEF0CF */
+    --color-text-secondary: #374151;
+    /* High-contrast body/subtitle text (AA+ on white & cream) */
+    --color-text-muted: #5B636A;
+    /* Captions, helper text, metadata */
+
+    /* Accent Hover & Soft Tint Pairs */
+    --color-gold-hover: #D49B00;
+    --color-gold-soft: #FEF6D8;
+    /* Subtle highlight boxes / tags */
+    --color-red-hover: #DC1E28;
+    --color-red-soft: #FFE5E7;
+    /* Alert / urgency banners */
+    --color-terracotta-hover: #A94B36;
+
+    /* ------------------------------------------------------------------------
+     3. SEMANTIC COLOR ROLES
+     ------------------------------------------------------------------------ */
+    /* Backgrounds */
+    --bg-page: var(--color-white);
+    --bg-section-alt: var(--color-cream);
+    --bg-surface: var(--color-white);
+    --bg-surface-subtle: var(--color-surface-subtle);
+    --bg-hero-fallback: var(--color-forest-900);
+    /* Fixes #FFFFFF on #FFFFFF before hero media loads */
+
+    /* Hero Overlays (guarantees WCAG AA+ for white hero headings) */
+    --overlay-hero: linear-gradient(90deg,
+            rgba(22, 48, 32, 0.82) 0%,
+            rgba(0, 0, 0, 0.45) 55%,
+            rgba(0, 0, 0, 0.15) 100%);
+
+    /* Text */
+    --text-primary: var(--color-black);
+    --text-secondary: var(--color-text-secondary);
+    --text-muted: var(--color-text-muted);
+    --text-inverse: var(--color-white);
+    --text-link: var(--color-black);
+    --text-link-hover: var(--color-terracotta);
+
+    /* Borders */
+    --border-default: var(--color-gray-border);
+    --border-strong: var(--color-black);
+    --border-accent: var(--color-gold);
+    --border-highlight: var(--color-red);
+    --border-forest: var(--color-forest-700);
+
+    /* Status */
+    --status-success: var(--color-forest-700);
+    --status-warning: var(--color-gold-hover);
+    --status-danger: var(--color-red);
+
+    /* ------------------------------------------------------------------------
+     4. TYPOGRAPHY
+     ------------------------------------------------------------------------ */
+    --font-family-base: 'CleanNumbers', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+
+    /* Type Scale */
+    --text-base: 16px;
+    --text-md: 19px;
+    --text-lg: 20px;
+    --text-xl: 25px;
+    --text-2xl: 30px;
+    --text-3xl: 40px;
+
+    /* Weights & Line Heights */
+    --font-weight-regular: 400;
+    --font-weight-semibold: 600;
+    --font-weight-bold: 700;
+    --leading-base: 1.5;
+    --leading-tight: 1.25;
+
+    /* Hierarchy */
+    --h1-size: var(--text-2xl);
+    /* 30px */
+    --h1-weight: var(--font-weight-regular);
+    --h1-leading: var(--leading-base);
+
+    --h2-size: var(--text-base);
+    /* 16px */
+    --h2-weight: var(--font-weight-regular);
+    --h2-leading: var(--leading-base);
+
+    --body-size: var(--text-base);
+    /* 16px */
+    --body-weight: var(--font-weight-regular);
+    --body-leading: var(--leading-base);
+
+    /* ------------------------------------------------------------------------
+     5. SPACING SCALE
+     ------------------------------------------------------------------------ */
+    --space-1: 8px;
+    --space-2: 12px;
+    --space-3: 15px;
+    --space-4: 16px;
+    --space-5: 20px;
+    --space-6: 40px;
+    --space-7: 60px;
+    --space-8: 150px;
+
+    /* ------------------------------------------------------------------------
+     6. RADII, SHADOWS & LAYOUT
+     ------------------------------------------------------------------------ */
+    --radius-md: 10px;
+    --radius-pill: 50px;
+
+    --shadow-card: 0px 10px 15px -3px rgba(0, 0, 0, 0.1),
+        0px 4px 6px -4px rgba(0, 0, 0, 0.1);
+    --shadow-subtle: 0px 2px 6px -1px rgba(22, 48, 32, 0.08);
+
+    --grid-columns: 3;
+    --layout-max-width: 1920px;
+
+    /* ------------------------------------------------------------------------
+     7. COMPONENT TOKENS
+     ------------------------------------------------------------------------ */
+    /* Button ("Book Safari") */
+    --btn-height: 40px;
+    --btn-min-width: 122px;
+    --btn-bg: var(--color-white);
+    --btn-text: var(--color-black);
+    --btn-border: 1px solid var(--color-black);
+    --btn-radius: var(--radius-md);
+    --btn-padding: var(--space-2) var(--space-2);
+    --btn-font-size: var(--text-base);
+    --btn-font-weight: var(--font-weight-semibold);
+    --btn-shadow: var(--shadow-card);
+    --btn-hover-bg: var(--color-red);
+    --btn-hover-text: var(--color-white);
+    --btn-hover-border: var(--color-red);
+
+    /* Card */
+    --card-bg: var(--color-white);
+    --card-text: var(--color-black);
+    --card-border: 1px solid var(--color-black);
+    --card-radius: var(--radius-md);
+    --card-padding: var(--space-2);
+    --card-shadow: var(--shadow-card);
+    --card-hover-bg: var(--color-red);
+    --card-hover-text: var(--color-white);
+
+    /* Link */
+    --link-text: var(--color-black);
+    --link-hover: var(--color-terracotta);
+    --link-size: var(--text-base);
+    --link-weight: var(--font-weight-regular);
+
+    /* Transitions */
+    --transition-fast: 150ms ease;
+    --transition-base: 220ms ease;
+}

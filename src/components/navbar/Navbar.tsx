@@ -13,9 +13,9 @@ export default function Navbar() {
                     <Link to='/PayNow' className="hover:text-[#C95F47]">Pay Now</Link>
                     <Link to='/ContactUs' className="hover:text-[#C95F47]">Contact Us </Link>
                 </div>
-                <div className="flex flex-rows items-center justify-center gap-[15px]">
+                <div className="flex flex-rows items-center justify-center gap-[15px] font-bold">
                     <p>+91- 9286543583</p>
-                    <Link to='/BookingForm' className="w-auto h-[40px] outline-none  flex items-center justify-center bg-white text-black border border-red  p-3 rounded-[10px] hover:bg-red-500 hover:text-white animate-pulse  bg-purple-600 font-semibold  shadow-lg shadow-[#FF5722]-500/50" >Book Safari</Link>
+                    <Link to='/BookingForm' className="w-auto h-[40px] outline-none  flex items-center justify-center bg-white text-black border border-red  p-3 rounded-[10px] hover:bg-red-500 hover:text-white animate-pulse  bg-red-600 font-semibold  shadow-lg shadow-[#FF5722]-100/50" >Book Safari</Link>
                 </div>
             </div>
         </>

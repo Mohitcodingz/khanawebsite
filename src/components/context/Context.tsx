@@ -8,11 +8,11 @@ import ContextData from '../../data/Context.json'
 export default function Context() {
 
     return (
-        <div className='w-full h-auto px-[50px] overflow-hidden'>
+        <div className='w-full h-auto  overflow-hidden'>
             {
                 ContextData.context.map((e) => (
-                    <div key={e.heading} className="w-full max-h-[500px] flex flex-rows gap-[40px] ">
-                        <div className="text-black">
+                    <div key={e.heading} className="w-full px-[150px] py-[20px] w-full grid grid-cols-2 gap-[40px] ">
+                        <div className="text-black w-full">
                             <h1 className="text-[20px]">{e.heading}</h1>
                             <hr className="text-yellow-500 w-[300px] my-[10px]" />
                             {e.subheading && <p className="text-sm">{e.subheading}</p>}
@@ -27,10 +27,44 @@ export default function Context() {
             }
             {
                 ContextData.History.map((f) => (
-                    <div key={f.heading} className='mt-[20px] flex flex-col'>
+                    <div key={f.heading} className='mt-[20px] py-[50px] px-[150px] flex flex-col  '>
                         <h1 className='text-[20px]'>{f.heading}</h1>
                         <hr className="text-yellow-500 w-[300px] my-[10px]" />
                         <p>{f.para}</p>
+                    </div>
+                ))
+            }
+            {
+                ContextData.Located.map((g) => (
+                    <div key={g.id} className="w-full px-[150px] py-[20px] overflow-x-auto">
+                        <table className="w-full border-collapse border border-gray-300 text-left text-black">
+                            <thead className="bg-[#EEF0CF]"
+                            >
+                                <tr>
+                                    {g.tableheads.map((head, index) => (
+                                        <th key={index} className="border border-gray-300 px-4 py-3 font-medium">
+                                            {head}
+                                        </th>
+                                    ))}
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    {g.Input1.map((cell, index) => (
+                                        <td key={index} className="border border-gray-300 px-4 py-3 align-top">
+                                            {cell}
+                                        </td>
+                                    ))}
+                                </tr>
+                                <tr>
+                                    {g.Input2.map((cell, index) => (
+                                        <td key={index} className="border border-gray-300 px-4 py-3 align-top">
+                                            {cell}
+                                        </td>
+                                    ))}
+                                </tr>
+                            </tbody>
+                        </table>
                     </div>
                 ))
             }
