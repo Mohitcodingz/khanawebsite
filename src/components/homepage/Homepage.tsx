@@ -1,4 +1,6 @@
 import Context from "../context/Context"
+import Faq from "../faq/Faq"
+import ThingsToDo from "../thingstodo/ThingsToDo"
 import BookingProcess from "./BookingProcess"
 import PlanTrip from "./PlanTrip"
 
@@ -15,7 +17,9 @@ function Homepage() {
             </div>
             <PlanTrip />
             <BookingProcess />
+            <ThingsToDo />
             <Context />
+            <Faq />
         </>
     )
 }

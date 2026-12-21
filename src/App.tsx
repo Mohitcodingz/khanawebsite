@@ -7,6 +7,9 @@ import HotelInKanha from "./components/HotelInKanha"
 import BookingForm from "./shared/BookingForm"
 import PayNow from "./components/PayNow"
 import ContactUs from "./components/ContactUs"
+import Footer from "./components/Footer"
+import AboutUS from "./components/AboutUS"
+import PrivatePolicy from "./components/PrivatePolicy"
 
 function App() {
   return (
@@ -21,8 +24,11 @@ function App() {
         <Route path="/BookingForm" element={<BookingForm />} />
         <Route path="/PayNow" element={<PayNow />} />
         <Route path="/ContactUs" element={<ContactUs />} />
+        <Route path="/aboutus" element={<AboutUS />} />
+        <Route path="/privacyPolicy" element={<PrivatePolicy />} />
         <Route path="*" element={<Navigate to='/' replace />} />
       </Routes>
+      <Footer />
     </>
   )
 }

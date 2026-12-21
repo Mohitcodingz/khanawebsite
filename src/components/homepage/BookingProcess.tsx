@@ -34,10 +34,9 @@ export default function BookingProcess() {
                     <div
                         key={step.heading}
                         className="relative z-10 flex flex-col items-center"
-                    >
-
+                    >   
                         {/* Circle */}
-                        <div className="w-10 h-10 shrink-0 rounded-full border-2 border-black bg-[#f0f2d5]" />
+                        <div className="w-10 h-10 shrink-0 rounded-full border-2 border-black bg-[#7ae7a4]" />
 
                         {/* Card */}
                         <div className="mt-10 w-full max-w-[300px] bg-white rounded-xl p-4 shadow-md">

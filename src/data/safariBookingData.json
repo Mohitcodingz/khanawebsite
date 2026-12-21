@@ -1,0 +1,94 @@
+{
+  "title": "Kanha National Safari Booking",
+  "bookingCardTitle": "Kanha National Safari Booking",
+  "contactPhone": "+91- 9286543583",
+  "contactPhoneHref": "tel:+919286543583",
+  "kanhaSafari": {
+    "heading": "Kanha National Park Jeep Safari Price",
+    "infoBanner": "Core and buffer safari operations depend on season, Forest Department rules and permit availability. Please select your date and zone to check the current booking options.",
+    "pricingCards": [
+      {
+        "id": "core-weekdays",
+        "type": "core",
+        "badge": "CORE ZONE",
+        "dayType": "Weekdays",
+        "indianPrice": "INR 9,500/ Jeep",
+        "foreignerPrice": "INR 14,000/ Jeep",
+        "zones": ["Kanha", "Kisli", "Mukki", "Sarhi"]
+      },
+      {
+        "id": "core-weekends",
+        "type": "core",
+        "badge": "CORE ZONE",
+        "dayType": "Weekends",
+        "indianPrice": "INR 10,500",
+        "foreignerPrice": "INR 16,000",
+        "zones": ["Kanha", "Kisli", "Mukki", "Sarhi"]
+      },
+      {
+        "id": "buffer-weekdays",
+        "type": "buffer",
+        "badge": "BUFFER ZONE",
+        "dayType": "Weekdays",
+        "indianPrice": "INR 8,000/Jeep",
+        "foreignerPrice": "INR 9,000/Jeep",
+        "zones": ["Khapa", "Khatiya", "Phen", "Sijora"]
+      },
+      {
+        "id": "buffer-weekends",
+        "type": "buffer",
+        "badge": "BUFFER ZONE",
+        "dayType": "Weekends",
+        "indianPrice": "INR 9,000/Jeep",
+        "foreignerPrice": "INR 10,000/Jeep",
+        "zones": ["Khapa", "Khatiya", "Phen", "Sijora"]
+      }
+    ],
+    "timings": {
+      "morning": "06:00 AM – 11:30 AM",
+      "evening": "03:00 PM – 06:00 PM",
+      "note": "Timings vary as season changes"
+    },
+    "guidelines": [
+      "Book as early as permitted for your preferred date. Availability and advance-booking windows are determined by the applicable booking rules.",
+      "Tourists are not allowed inside the safari zones beyond the safari hours.",
+      "Tiger or other wild animal sightings are never guaranteed during the Kanha jeep safari.",
+      "One must abide by Kanha National Park’s guidelines and follow the safari guide and driver."
+    ]
+  },
+  "notes": {
+    "idProofDisclaimer": "* Only one valid Govt photo ID proof is required of the group tour leader."
+  },
+  "zonesByVehicle": {
+    "Jeep Safari": [
+      "Western Range (Bagori)",
+      "Central Range (Kohora)",
+      "Eastern Range (Agaratoli)",
+      "Burapahar Range"
+    ],
+    "Elephant Safari": [
+      "Western Range (Bagori)",
+      "Central Range (Kohora)"
+    ]
+  },
+  "slotsByVehicle": {
+    "Jeep Safari": [
+      "Morning: 7:30 AM to 9:30 AM",
+      "Morning: 9:30 AM to 11:30 AM",
+      "Afternoon: 1:30 PM to 3:30 PM",
+      "Afternoon: 2:35 PM to 4:35 PM"
+    ],
+    "Elephant Safari": [
+      "Morning: 5:00 AM / 6:00 AM",
+      "Morning: 6:00 AM / 7:00 AM"
+    ]
+  },
+  "personOptions": [
+    "1 Person",
+    "2 Persons",
+    "3 Persons",
+    "4 Persons",
+    "5 Persons",
+    "6 Persons"
+  ]
+}   

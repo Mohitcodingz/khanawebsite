@@ -33,7 +33,7 @@ export default function PlanTrip() {
     return (
         <div>
             <div className="flex flex-col items-center justify-center font-bold py-5 w-full h-auto">
-                <h1 className="text-[40px]">Plan Your Kanha Wildlife Trip</h1>
+                <h1 className="text-[40px] ">Plan Your Kanha Wildlife Trip</h1>
 
                 <p>Safari permits, tours, and stays — all in one place.</p>
             </div>
@@ -47,7 +47,7 @@ export default function PlanTrip() {
                             <div className="w-full grid grid-cols-[85%_15%]  ">
                                 <p>{e.para}</p>
                                 <div className="w-full h-full items flex items-end justify-end">
-                                    <FaArrowRightLong className="    text-[50px] border w-[40px] h-[40px] rounded-[50px] p-3 border-transparent text-[var(--color-forest-900)] bg-[var(--color-terracotta)] cursor-pointer hover:bg-[var(--color-red-hover)] arrowEffect" />
+                                    <FaArrowRightLong className="text-[50px] border w-[40px] h-[40px] rounded-[50px] p-3 border-transparent text-white bg-[var(--color-terracotta)] cursor-pointer hover:bg-[var(--color-red-hover)] arrowEffect" />
                                 </div>
                             </div>
                         </div>
