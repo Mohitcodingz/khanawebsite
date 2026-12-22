@@ -10,7 +10,7 @@ export default function Navbar() {
                     <Link to='/safariBooking' className="hover:text-[#C95F47]">Safari Booking </Link>
                     <Link to='/tourPackages' className="hover:text-[#C95F47]">Tour Packages </Link>
                     <Link to='/hotelInKanha' className="hover:text-[#C95F47]">Hotel in Kanha </Link>
-                    <Link to='/PayNow' className="hover:text-[#C95F47]">Pay Now</Link>
+                    {/* <Link to='/PayNow' className="hover:text-[#C95F47]">Pay Now</Link> */}
                     <Link to='/ContactUs' className="hover:text-[#C95F47]">Contact Us </Link>
                 </div>
                 <div className="flex flex-rows items-center justify-center gap-[15px] font-bold">

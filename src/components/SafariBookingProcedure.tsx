@@ -95,7 +95,7 @@ export default function SafariBookingProcedure() {
     return (
         <section className="bg-[#f7f8f4] py-10 sm:py-14 px-4 sm:px-6 lg:px-8 text-slate-800">
             <div className="max-w-7xl mx-auto">
-                <h1 className="text-center text-2xl sm:text-4xl font-extrabold text-[#123d2a] tracking-tight mb-8 sm:mb-10">
+                <h1 className="text-center text-2xl sm:text-4xl font-extrabold text-[#0E1612] tracking-tight mb-8 sm:mb-10">
                     {safariData.title}
                 </h1>
 
@@ -107,9 +107,9 @@ export default function SafariBookingProcedure() {
                         </h2>
 
                         {/* Dark Green Info Banner */}
-                        <div className="bg-[#1f513b] rounded-xl px-4 py-3.5 sm:px-5 sm:py-4 flex items-start gap-3 text-white text-xs sm:text-sm leading-relaxed">
-                            <FaInfoCircle className="w-4 h-4 shrink-0 mt-0.5 text-[#f0d050]" />
-                            <p>{kanhaSafari.infoBanner}</p>
+                        <div className="bg-[#7AE7A4] rounded-xl px-4 py-3.5 sm:px-5 sm:py-4 flex items-start gap-3 text-white text-xs sm:text-sm leading-relaxed">
+                            <FaInfoCircle className="w-4 h-4 shrink-0 mt-0.5 text-black" />
+                            <p className='text-black'>{kanhaSafari.infoBanner}</p>
                         </div>
 
                         {/* 2x2 Zone Pricing Cards */}
@@ -126,8 +126,8 @@ export default function SafariBookingProcedure() {
                                         <div className="flex items-center justify-between gap-2 pb-3 border-b border-slate-100">
                                             <span
                                                 className={`text-[11px] font-bold uppercase tracking-wide px-2.5 py-1 rounded ${isCore
-                                                        ? 'bg-[#e6f0ec] text-[#123d2a]'
-                                                        : 'bg-[#fcf1cf] text-[#5c3d00]'
+                                                    ? 'bg-[#e6f0ec] text-[#FF5722]'
+                                                    : 'bg-[#fcf1cf] text-[#5c3d00]'
                                                     }`}
                                             >
                                                 {card.badge}
@@ -217,7 +217,7 @@ export default function SafariBookingProcedure() {
 
                     {/* RIGHT: Calendar & Booking Form */}
                     <div className="lg:col-span-5 bg-white rounded-2xl border border-slate-200/80 shadow-sm p-5 sm:p-6 space-y-5">
-                        <div className="bg-[#18442f] rounded-xl px-4 sm:px-5 py-4 flex flex-wrap items-center justify-between gap-2">
+                        <div className="bg-[#14201A] rounded-xl px-4 sm:px-5 py-4 flex flex-wrap items-center justify-between gap-2">
                             <h2 className="text-sm sm:text-base font-bold text-white">
                                 {safariData.bookingCardTitle}
                             </h2>
@@ -237,7 +237,7 @@ export default function SafariBookingProcedure() {
                                     disabled={isPrevDisabled}
                                     aria-label="Previous month"
                                     className={`w-8 h-8 rounded-lg border border-slate-200 bg-white flex items-center justify-center transition ${isPrevDisabled
-                                        ? 'text-slate-300 cursor-not-allowed'
+                                        ? 'text-green-400 cursor-not-allowed'
                                         : 'text-slate-700 hover:bg-slate-50 cursor-pointer'
                                         }`}
                                 >
@@ -284,7 +284,7 @@ export default function SafariBookingProcedure() {
                                                 disabled={isPast}
                                                 onClick={() => setSelectedDate(cellDate)}
                                                 className={`w-9 h-9 rounded-lg text-xs sm:text-sm font-semibold transition ${isSelected
-                                                    ? 'bg-[#18442f] text-white border-2 border-[#eab308] shadow-sm cursor-pointer'
+                                                    ? 'bg-[#7AE7A4] text-black border-2 border-[#eab308] shadow-sm cursor-pointer'
                                                     : isPast
                                                         ? 'text-slate-400 cursor-not-allowed'
                                                         : 'text-slate-800 hover:bg-[#18442f]/10 cursor-pointer'
@@ -405,7 +405,7 @@ export default function SafariBookingProcedure() {
                                 />
                                 <button
                                     type="submit"
-                                    className="w-full bg-[#0b532b] hover:bg-[#084222] text-white font-bold text-xs sm:text-sm uppercase tracking-wide py-2.5 px-4 rounded-lg transition cursor-pointer"
+                                    className="w-full bg-[#14201A] text-white hover:bg-[#7AE7A4] hover:text-black font-bold text-xs sm:text-sm uppercase tracking-wide py-2.5 px-4 rounded-lg transition cursor-pointer"
                                 >
                                     Book Safari Now
                                 </button>
