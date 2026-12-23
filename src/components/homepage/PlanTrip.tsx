@@ -19,23 +19,21 @@ export default function PlanTrip() {
             img: packageBanner,
             head: "Tour Packages",
             para: "Select Kisli, Mukki, Sarhi, or Kanha core zone and your preferred safari slot.",
-            path: "/tourPackages"
-
+            path: "/tour-packages"
         },
         {
             id: 2,
             img: SafariBanner,
             head: "Safari Booking",
             para: "Share traveller details, add hotel if needed, and complete secure online payment.",
-            path: "/safariBooking"
-
+            path: "/safari-booking"
         },
         {
             id: 3,
             img: hotelBanner,
             head: "Hotel Booking",
             para: "Receive permit confirmation and meet your guide at the gate for an unforgettable ride.",
-            path: "/hotelInKanha"
+            path: "/hotels"
 
         }
     ]

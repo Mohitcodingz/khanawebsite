@@ -1,0 +1,282 @@
+[
+  {
+    "id": 1,
+    "title": "Infinity Resorts Kanha",
+    "imageSrc": "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&q=80&w=1200",
+    "imageAlt": "Infinity Resorts Kanha pool view",
+    "rating": "4 Star",
+    "starCount": 4,
+    "gate": "Mukki Gate, Balaghat",
+    "description": "Eco-friendly luxury stay surrounded by sal forest —",
+    "amenities": ["Pool", "Wifi", "Dining"],
+    "price": "₹7,800",
+    "href": "/hotels/1",
+    "about": "Nestled near Mukki Gate, Infinity Resorts Kanha blends modern comfort with the raw wilderness of Kanha National Park. Wake up to birdsong, enjoy forest-facing rooms, and unwind by the pool after an early morning safari.",
+    "roomTypes": [
+      {
+        "name": "Deluxe Forest Room",
+        "price": "₹7,800 / night",
+        "imageSrc": "https://images.unsplash.com/photo-1611892440504-42a792e24d32?auto=format&fit=crop&q=80&w=800",
+        "features": ["King bed", "Forest view", "AC & Wi-Fi"]
+      },
+      {
+        "name": "Premium Cottage",
+        "price": "₹9,500 / night",
+        "imageSrc": "https://images.unsplash.com/photo-1590490360182-c33d57733427?auto=format&fit=crop&q=80&w=800",
+        "features": ["Private veranda", "King bed", "Jacuzzi"]
+      },
+      {
+        "name": "Family Suite",
+        "price": "₹12,500 / night",
+        "imageSrc": "https://images.unsplash.com/photo-1566665797739-1674de7a421a?auto=format&fit=crop&q=80&w=800",
+        "features": ["2 bedrooms", "Living area", "Forest deck"]
+      }
+    ],
+    "facilities": [
+      "Wake-up call",
+      "Multi-cuisine dining",
+      "Jungle safaris",
+      "Internet - Wi-Fi",
+      "24×7 front desk",
+      "Doctor on call",
+      "Firefighting",
+      "Baggage check-in & safes",
+      "Spacious dining hall",
+      "Pool table",
+      "Coffee & tea maker",
+      "Housekeeping",
+      "Bird photography",
+      "Swimming pool",
+      "Private decks",
+      "Nature walks & cultural shows",
+      "Security & parking",
+      "24/7 CCTV cameras",
+      "Electricity backup"
+    ],
+    "smallContent": "Check-in time is 2:00 PM and check-out is 11:00 AM. All guests must carry valid government-issued photo ID. Safari bookings close 24 hours prior to departure and are subject to forest department permits. Quiet hours are observed after 10:00 PM to protect local wildlife. Children below 5 years stay free with existing bedding. Cancellations within 48 hours of arrival are non-refundable during peak season."
+  },
+  {
+    "id": 2,
+    "title": "Krishna Jungle Resort Kanha",
+    "imageSrc": "https://images.unsplash.com/photo-1571896349842-33c89424de2d?auto=format&fit=crop&q=80&w=1200",
+    "imageAlt": "Krishna Jungle Resort Kanha pool",
+    "rating": "3 Star",
+    "starCount": 3,
+    "gate": "Khatia Gate, Mocha",
+    "description": "Comfortable jungle resort with modern amenities, ideal for...",
+    "amenities": ["Pool", "Wifi", "Dining"],
+    "price": "₹5,500",
+    "href": "/hotels/2",
+    "about": "Located close to Khatia Gate, Krishna Jungle Resort offers warm hospitality, spacious lawns, and quick access to core safari zones. Ideal for families and wildlife photographers looking for a relaxed base in Kanha.",
+    "roomTypes": [
+      {
+        "name": "Standard Jungle Room",
+        "price": "₹5,500 / night",
+        "imageSrc": "https://images.unsplash.com/photo-1631049307264-da0ec9d70304?auto=format&fit=crop&q=80&w=800",
+        "features": ["Queen bed", "Garden view", "AC"]
+      },
+      {
+        "name": "Deluxe Pool View",
+        "price": "₹6,800 / night",
+        "imageSrc": "https://images.unsplash.com/photo-1595576508898-0ad5c879a061?auto=format&fit=crop&q=80&w=800",
+        "features": ["King bed", "Pool view", "Balcony"]
+      },
+      {
+        "name": "Family Cottage",
+        "price": "₹8,900 / night",
+        "imageSrc": "https://images.unsplash.com/photo-1578683010236-d716f9a3f461?auto=format&fit=crop&q=80&w=800",
+        "features": ["2 rooms", "Sit-out area", "Breakfast included"]
+      }
+    ],
+    "facilities": [
+      "Wake-up call",
+      "Multi-cuisine dining",
+      "Jungle safaris",
+      "Internet - Wi-Fi",
+      "24×7 front desk",
+      "Doctor on call",
+      "Firefighting",
+      "Baggage check-in & safes",
+      "Spacious dining hall",
+      "Pool table",
+      "Coffee & tea maker",
+      "Housekeeping",
+      "Bird photography",
+      "Swimming pool",
+      "Private decks",
+      "Nature walks & cultural shows",
+      "Security & parking",
+      "24/7 CCTV cameras",
+      "Electricity backup"
+    ],
+    "smallContent": "Check-in 2:00 PM · Check-out 11:00 AM. Safari pick-up is arranged directly from the resort lobby. Alcohol consumption is not permitted in public lawn areas. Outside food and loud music are restricted after 9:30 PM. Please confirm safari zone availability at the front desk upon arrival."
+  },
+  {
+    "id": 3,
+    "title": "Kusum Resort Kanha",
+    "imageSrc": "https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&q=80&w=1200",
+    "imageAlt": "Kusum Resort Kanha night garden",
+    "rating": "3 Star",
+    "starCount": 3,
+    "gate": "Khatia Gate, Mocha",
+    "description": "Budget-friendly resort with cottage-style rooms and easy...",
+    "amenities": ["Pool", "Wifi", "Dining"],
+    "price": "₹5,500",
+    "href": "/hotels/3",
+    "about": "A budget-friendly retreat near Khatia Gate featuring cozy cottage-style rooms, warm local meals, and a peaceful garden setting—perfect for budget travellers and small groups.",
+    "roomTypes": [
+      {
+        "name": "Garden Cottage",
+        "price": "₹5,500 / night",
+        "imageSrc": "https://images.unsplash.com/photo-1598928506311-c55ded91a20c?auto=format&fit=crop&q=80&w=800",
+        "features": ["Double bed", "Garden access", "Fan/AC"]
+      },
+      {
+        "name": "AC Deluxe Room",
+        "price": "₹6,500 / night",
+        "imageSrc": "https://images.unsplash.com/photo-1560185007-cde436f6a4d0?auto=format&fit=crop&q=80&w=800",
+        "features": ["Queen bed", "TV", "Hot water"]
+      },
+      {
+        "name": "Triple Sharing Room",
+        "price": "₹7,400 / night",
+        "imageSrc": "https://images.unsplash.com/photo-1555854877-bab0e564b8d5?auto=format&fit=crop&q=80&w=800",
+        "features": ["3 beds", "Forest side", "Breakfast"]
+      }
+    ],
+    "facilities": [
+      "Wake-up call",
+      "Multi-cuisine dining",
+      "Jungle safaris",
+      "Internet - Wi-Fi",
+      "24×7 front desk",
+      "Doctor on call",
+      "Firefighting",
+      "Baggage check-in & safes",
+      "Spacious dining hall",
+      "Pool table",
+      "Coffee & tea maker",
+      "Housekeeping",
+      "Bird photography",
+      "Swimming pool",
+      "Private decks",
+      "Nature walks & cultural shows",
+      "Security & parking",
+      "24/7 CCTV cameras",
+      "Electricity backup"
+    ],
+    "smallContent": "Standard check-in is at 1:00 PM and check-out at 10:30 AM. Valid ID proof is mandatory for all guests including children. Meals are served in the central dining hall at fixed timings. Power backup is available for lights and fans only. Cancellations 24 hours prior to arrival may attract a one-night retention charge."
+  },
+  {
+    "id": 4,
+    "title": "Soulacia Hotel & Resort",
+    "imageSrc": "https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?auto=format&fit=crop&q=80&w=1200",
+    "imageAlt": "Soulacia Hotel & Resort poolside",
+    "rating": "4 Star",
+    "starCount": 4,
+    "gate": "Khatia Gate, Mocha",
+    "description": "Boutique hotel and resort offering curated wildlife...",
+    "amenities": ["Pool", "Wifi", "Dining"],
+    "price": "₹8,000",
+    "href": "/hotels/4",
+    "about": "Soulacia Hotel & Resort is a boutique property near Khatia Gate combining contemporary architecture with nature trails. Enjoy curated wildlife experiences, an outdoor pool, and farm-to-table dining.",
+    "roomTypes": [
+      {
+        "name": "Boutique Room",
+        "price": "₹8,000 / night",
+        "imageSrc": "https://images.unsplash.com/photo-1618773928121-c32242e63f39?auto=format&fit=crop&q=80&w=800",
+        "features": ["King bed", "Pool access", "Smart TV"]
+      },
+      {
+        "name": "Luxury Villa",
+        "price": "₹10,500 / night",
+        "imageSrc": "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&q=80&w=800",
+        "features": ["Private plunge pool", "King bed", "Mini bar"]
+      },
+      {
+        "name": "Premium Family Suite",
+        "price": "₹13,200 / night",
+        "imageSrc": "https://images.unsplash.com/photo-1578683010236-d716f9a3f461?auto=format&fit=crop&q=80&w=800",
+        "features": ["2 bedrooms", "Living room", "Garden view"]
+      }
+    ],
+    "facilities": [
+      "Wake-up call",
+      "Multi-cuisine dining",
+      "Jungle safaris",
+      "Internet - Wi-Fi",
+      "24×7 front desk",
+      "Doctor on call",
+      "Firefighting",
+      "Baggage check-in & safes",
+      "Spacious dining hall",
+      "Pool table",
+      "Coffee & tea maker",
+      "Housekeeping",
+      "Bird photography",
+      "Swimming pool",
+      "Private decks",
+      "Nature walks & cultural shows",
+      "Security & parking",
+      "24/7 CCTV cameras",
+      "Electricity backup"
+    ],
+    "smallContent": "Check-in 2:00 PM · Check-out 12:00 PM. Early check-in is subject to room availability. Guests are requested to wear muted colours during jungle safaris. Drone flying is strictly prohibited near forest buffer zones. Complimentary Wi-Fi is available in public areas and rooms."
+  },
+  {
+    "id": 5,
+    "title": "Tuli Tiger Corridor Resort",
+    "imageSrc": "https://images.unsplash.com/photo-1596394516093-501ba68a0ba6?auto=format&fit=crop&q=80&w=1200",
+    "imageAlt": "Tuli Tiger Corridor Resort pathway",
+    "rating": "4 Star",
+    "starCount": 4,
+    "gate": "Khatia Gate, Mocha",
+    "description": "Premium resort on the tiger corridor with spacious rooms...",
+    "amenities": ["Pool", "Wifi", "Dining"],
+    "price": "₹12,500",
+    "href": "/hotels/5",
+    "about": "Set along the tiger corridor near Khatia Gate, Tuli Tiger Corridor Resort offers spacious cottages, naturalist-led walks, and sunset decks overlooking the buffer forest.",
+    "roomTypes": [
+      {
+        "name": "Corridor Deluxe Room",
+        "price": "₹12,500 / night",
+        "imageSrc": "https://images.unsplash.com/photo-1590490360182-c33d57733427?auto=format&fit=crop&q=80&w=800",
+        "features": ["King bed", "Forest deck", "AC & Wi-Fi"]
+      },
+      {
+        "name": "Tiger Villa",
+        "price": "₹15,800 / night",
+        "imageSrc": "https://images.unsplash.com/photo-1611892440504-42a792e24d32?auto=format&fit=crop&q=80&w=800",
+        "features": ["Private lawn", "Bathtub", "Butler service"]
+      },
+      {
+        "name": "Corridor Presidential Suite",
+        "price": "₹19,500 / night",
+        "imageSrc": "https://images.unsplash.com/photo-1631049307264-da0ec9d70304?auto=format&fit=crop&q=80&w=800",
+        "features": ["2 bedrooms", "Lounge", "All meals included"]
+      }
+    ],
+    "facilities": [
+      "Wake-up call",
+      "Multi-cuisine dining",
+      "Jungle safaris",
+      "Internet - Wi-Fi",
+      "24×7 front desk",
+      "Doctor on call",
+      "Firefighting",
+      "Baggage check-in & safes",
+      "Spacious dining hall",
+      "Pool table",
+      "Coffee & tea maker",
+      "Housekeeping",
+      "Bird photography",
+      "Swimming pool",
+      "Private decks",
+      "Nature walks & cultural shows",
+      "Security & parking",
+      "24/7 CCTV cameras",
+      "Electricity backup"
+    ],
+    "smallContent": "Check-in 2:00 PM · Check-out 11:00 AM. Safari bookings must be confirmed at least 24 hours in advance with ID copies. Night movement outside cottages is accompanied by resort staff. Please avoid single-use plastics inside the forest buffer zone. Full cancellation policy applies to peak holiday weekends."
+  }
+]

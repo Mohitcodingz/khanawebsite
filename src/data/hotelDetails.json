@@ -1,0 +1,56 @@
+{
+  "id": 1,
+  "title": "Infinity Resorts Kanha",
+  "imageSrc": "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&q=80&w=1200",
+  "imageAlt": "Infinity Resorts Kanha pool view",
+  "rating": "4 Star",
+  "starCount": 4,
+  "gate": "Mukki Gate, Balaghat",
+  "description": "Eco-friendly luxury stay surrounded by sal forest —",
+  "amenities": ["Pool", "Wifi", "Dining"],
+  "price": "₹7,800",
+  "href": "#book-infinity",
+  "about": "Nestled near Mukki Gate, Infinity Resorts Kanha blends modern comfort with the raw wilderness of Kanha National Park. Wake up to birdsong, enjoy forest-facing rooms, and unwind by the pool after an early morning safari.",
+  "roomTypes": [
+    {
+      "name": "Deluxe Forest Room",
+      "price": "₹7,800 / night",
+      "imageSrc": "https://images.unsplash.com/photo-1611892440504-42a792e24d32?auto=format&fit=crop&q=80&w=800",
+      "features": ["King bed", "Forest view", "AC & Wi-Fi"]
+    },
+    {
+      "name": "Premium Cottage",
+      "price": "₹9,500 / night",
+      "imageSrc": "https://images.unsplash.com/photo-1590490360182-c33d57733427?auto=format&fit=crop&q=80&w=800",
+      "features": ["Private veranda", "King bed", "Jacuzzi"]
+    },
+    {
+      "name": "Family Suite",
+      "price": "₹12,500 / night",
+      "imageSrc": "https://images.unsplash.com/photo-1566665797739-1674de7a421a?auto=format&fit=crop&q=80&w=800",
+      "features": ["2 bedrooms", "Living area", "Forest deck"]
+    }
+  ],
+  "facilities": [
+    "Wake-up call",
+    "Multi-cuisine dining",
+    "Jungle safaris",
+    "Internet - Wi-Fi",
+    "24×7 front desk",
+    "Doctor on call",
+    "Firefighting",
+    "Baggage check-in & safes",
+    "Spacious dining hall",
+    "Pool table",
+    "Coffee & tea maker",
+    "Housekeeping",
+    "Bird photography",
+    "Swimming pool",
+    "Private decks",
+    "Nature walks & cultural shows",
+    "Security & parking",
+    "24/7 CCTV cameras",
+    "Electricity backup"
+  ],
+  "smallContent": "Important check-in policy, safari timings, cancellation terms, and forest department rules apply. Quiet hours are observed after 10 PM to protect wildlife. All guests must carry valid government-issued photo ID. Children below 5 stay free with existing bedding. Book safaris at least 24 hours in advance during peak season."
+}
