@@ -1,4 +1,4 @@
-import React, { useMemo, useState } from 'react';
+import { useMemo, useState, type ChangeEvent, type FormEvent } from 'react';
 import {
     FaChevronLeft,
     FaChevronRight,
@@ -65,7 +65,7 @@ export default function SafariBookingProcedure() {
         setViewMonth(next.getMonth());
     };
 
-    const handleVehicleChange = (e: React.ChangeEvent<HTMLSelectElement>) => {
+    const handleVehicleChange = (e: ChangeEvent<HTMLSelectElement>) => {
         const vehicle = e.target.value as VehicleType;
         setFormData((prev) => ({
             ...prev,
@@ -76,13 +76,13 @@ export default function SafariBookingProcedure() {
     };
 
     const handleChange = (
-        e: React.ChangeEvent<HTMLInputElement | HTMLSelectElement>
+        e: ChangeEvent<HTMLInputElement | HTMLSelectElement>
     ) => {
         const { name, value } = e.target;
         setFormData((prev) => ({ ...prev, [name]: value }));
     };
 
-    const handleSubmit = (e: React.FormEvent<HTMLFormElement>) => {
+    const handleSubmit = (e: FormEvent<HTMLFormElement>) => {
         e.preventDefault();
         console.log({ ...formData, date: formatISO(selectedDate) });
         setShowSuccess(true);
