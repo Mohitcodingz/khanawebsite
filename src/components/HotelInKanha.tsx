@@ -6,7 +6,7 @@ export default function HotelInKanha() {
   return (
     <section className="min-h-screen w-full bg-[#F0F2D5]/40 px-4 py-8 sm:px-6 lg:px-10">
       <div className="mx-auto max-w-6xl">
-        <h1 className="mb-6 font-serif text-2xl font-bold text-[#0E1612] sm:text-3xl">
+        <h1 className="mb-8 font-serif text-2xl font-bold text-[#0E1612] sm:text-3xl text-center ">
           Hotels In Kanha
         </h1>
         <div className="grid w-full grid-cols-1 gap-5 md:grid-cols-2">

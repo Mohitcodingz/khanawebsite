@@ -4,7 +4,7 @@ import Navbar from "./components/navbar/Navbar";
 import SafariBooking from "./components/SafariBooking";
 import TourPackages from "./components/TourPackages";
 import HotelInKanha from "./components/HotelInKanha";
-import PayNow from "./components/PayNow";
+// import PayNow from "./components/PayNow";
 import ContactUs from "./components/ContactUs";
 import Footer from "./components/Footer";
 import AboutUS from "./components/AboutUS";
@@ -21,10 +21,10 @@ function App() {
         <Route path="/tour-packages" element={<TourPackages />} />
         <Route path="/hotels" element={<HotelInKanha />} />
         <Route path="/hotels/:id" element={<HotelDetailPage />} />
-        <Route path="/pay-now" element={<PayNow />} />
-        <Route path="/contact" element={<ContactUs />} />
-        <Route path="/about" element={<AboutUS />} />
-        <Route path="/privacy-policy" element={<PrivatePolicy />} />
+        {/* <Route path="/pay-now" element={<PayNow />} /> */}
+        <Route path="/contactUs" element={<ContactUs />} />
+        <Route path="/aboutUs" element={<AboutUS />} />
+        <Route path="/privacyPolicy" element={<PrivatePolicy />} />
         <Route path="*" element={<Navigate to="/" replace />} />
       </Routes>
       <Footer />
