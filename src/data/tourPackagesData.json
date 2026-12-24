@@ -1,0 +1,54 @@
+{
+  "heading": "Kanha Tour Packages",
+  "subtitle": "Wildlife stays, jeep safari assistance, and transfers organized around your dates.",
+  "packages": [
+    {
+      "id": 1,
+      "code": "01",
+      "slug": "kanha-tour-1n-2d",
+      "title": "Kanha Tour 1N/2D",
+      "shortDuration": "1N / 2D",
+      "duration": "1 Night / 2 Days",
+      "location": "Kanha National Park",
+      "imageKey": "pkg1",
+      "description": "A short wildlife getaway featuring a guided jeep safari slot, comfortable resort stay, and smooth local coordination.",
+      "highlights": ["Jeep Safari", "Resort Stay", "Meals"]
+    },
+    {
+      "id": 2,
+      "code": "02",
+      "slug": "kanha-tour-2n-3d",
+      "title": "Kanha Tour 2N/3D",
+      "shortDuration": "2N / 3D",
+      "duration": "2 Nights / 3 Days",
+      "location": "Mukki / Kisli Gate",
+      "imageKey": "pkg2",
+      "description": "Balanced weekend itinerary covering multiple core or buffer safari zones with relaxed stay options near the entry gates.",
+      "highlights": ["2 Safaris", "Jungle Resort", "Transfers"]
+    },
+    {
+      "id": 3,
+      "code": "03",
+      "slug": "kanha-tour-3n-4d",
+      "title": "Kanha Tour 3N/4D",
+      "shortDuration": "3N / 4D",
+      "duration": "3 Nights / 4 Days",
+      "location": "Khatiya / Sarhi Gate",
+      "imageKey": "pkg3",
+      "description": "Extended forest retreat giving more time across Kanha's meadows and sal forests along with optional local village visits.",
+      "highlights": ["3 Safaris", "Premium Stay", "Sightseeing"]
+    },
+    {
+      "id": 4,
+      "code": "04",
+      "slug": "kanha-tour-4n-5d",
+      "title": "Kanha Tour 4N/5D",
+      "shortDuration": "4N / 5D",
+      "duration": "4 Nights / 5 Days",
+      "location": "Kanha National Park",
+      "imageKey": "pkg4",
+      "description": "A slower-paced wildlife holiday designed for families and photographers wanting deeper exploration across different park zones.",
+      "highlights": ["4 Safaris", "All Meals", "Custom Plan"]
+    }
+  ]
+}
