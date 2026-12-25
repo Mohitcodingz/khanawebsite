@@ -178,8 +178,8 @@ export default function PackageDetail() {
     }
 
     return (
-        <section className="bg-[#F8F9F1] min-h-screen py-8 sm:py-10 px-4 sm:px-6 text-[#374151]">
-            <div className="max-w-6xl mx-auto space-y-6">
+        <section className="bg-[#F8F9F1] min-h-screen py-5 sm:py-10 px-3 sm:px-6 text-[#374151]">
+            <div className="max-w-6xl mx-auto space-y-5 sm:space-y-6">
                 {/* Back Link */}
                 <Link
                     to="/tour-packages"
@@ -190,26 +190,26 @@ export default function PackageDetail() {
                 </Link>
 
                 {/* SECTION 1: Hero & Sticky Olive-Cream Enquiry Sidebar */}
-                <div className="grid grid-cols-1 lg:grid-cols-[1.65fr_1fr] gap-6 items-start">
+                <div className="grid grid-cols-1 lg:grid-cols-[1.65fr_1fr] gap-5 sm:gap-6 items-start">
                     {/* Left: Title, Pills & Framed Hero Image */}
                     <div className="space-y-4">
                         <div>
-                            <h1 className="font-serif text-3xl sm:text-4xl font-bold text-[#0E1612] tracking-tight">
+                            <h1 className="font-serif text-2xl sm:text-4xl font-bold text-[#0E1612] tracking-tight leading-tight">
                                 {pkg.title}
                             </h1>
 
                             <div className="mt-3 flex flex-wrap items-center gap-2">
-                                <span className="inline-flex items-center gap-1.5 bg-[#EEF0CF] text-[#16261E] text-xs font-semibold px-3 py-1.5 rounded-full">
+                                <span className="inline-flex max-w-full items-center gap-1.5 bg-[#EEF0CF] text-[#16261E] text-[11px] sm:text-xs font-semibold px-2.5 sm:px-3 py-1.5 rounded-full">
                                     <IoMdTime className="w-3.5 h-3.5 text-[#C9644A]" />
-                                    <span>{pkg.duration}</span>
+                                    <span className="truncate">{pkg.duration}</span>
                                 </span>
-                                <span className="inline-flex items-center gap-1.5 bg-[#EEF0CF] text-[#16261E] text-xs font-semibold px-3 py-1.5 rounded-full">
+                                <span className="inline-flex max-w-full items-center gap-1.5 bg-[#EEF0CF] text-[#16261E] text-[11px] sm:text-xs font-semibold px-2.5 sm:px-3 py-1.5 rounded-full">
                                     <FaBinoculars className="w-3.5 h-3.5 text-[#C9644A]" />
-                                    <span>{pkg.safariCount}</span>
+                                    <span className="truncate">{pkg.safariCount}</span>
                                 </span>
-                                <span className="inline-flex items-center gap-1.5 bg-[#FEF6D8] text-[#7A4E00] text-xs font-semibold px-3 py-1.5 rounded-full">
-                                    <IoLocationSharp className="w-3.5 h-3.5" />
-                                    <span>{pkg.location}</span>
+                                <span className="inline-flex max-w-full items-center gap-1.5 bg-[#FEF6D8] text-[#7A4E00] text-[11px] sm:text-xs font-semibold px-2.5 sm:px-3 py-1.5 rounded-full">
+                                    <IoLocationSharp className="w-3.5 h-3.5 shrink-0" />
+                                    <span className="truncate">{pkg.location}</span>
                                 </span>
                             </div>
                         </div>
@@ -218,32 +218,32 @@ export default function PackageDetail() {
                             <img
                                 src={IMAGE_MAP[pkg.imageKey] ?? packageBanner}
                                 alt={pkg.title}
-                                className="w-full h-[260px] sm:h-[380px] object-cover"
+                                className="w-full h-[220px] xs:h-[260px] sm:h-[380px] object-cover"
                             />
-                            <span className="absolute top-4 left-4 inline-flex items-center gap-1.5 bg-[#16261E]/90 text-white text-xs font-semibold px-3 py-1 rounded-full">
+                            <span className="absolute top-3 left-3 sm:top-4 sm:left-4 max-w-[calc(100%-1.5rem)] inline-flex items-center gap-1.5 bg-[#16261E]/90 text-white text-[11px] sm:text-xs font-semibold px-2.5 sm:px-3 py-1 rounded-full">
                                 <span className="text-[#F0B100] font-bold">{pkg.code}</span>
                                 <span aria-hidden="true">•</span>
-                                <span>{pkg.shortDuration}</span>
+                                <span className="truncate">{pkg.shortDuration}</span>
                             </span>
                         </div>
                     </div>
 
                     {/* Right: Sticky Olive-Cream Enquiry Card */}
-                    <aside className="bg-[#EEF0CF] border border-[#DCE0B8] rounded-2xl p-5 sm:p-6 lg:sticky lg:top-6">
+                    <aside className="w-full min-w-0 bg-[#EEF0CF] border border-[#DCE0B8] rounded-2xl p-4 sm:p-6 lg:sticky lg:top-6">
                         {/* Top Contact / Price Row */}
-                        <div className="flex items-center justify-between gap-3 pb-4 border-b border-[#DCE0B8]">
+                        <div className="flex items-center justify-between gap-2 pb-4 border-b border-[#DCE0B8]">
                             <a
                                 href={packagesData.contactPhoneHref}
-                                className="flex items-center gap-3 group"
+                                className="flex min-w-0 items-center gap-2.5 sm:gap-3 group"
                             >
                                 <span className="w-10 h-10 rounded-full bg-[#16261E] text-[#F0B100] flex items-center justify-center shrink-0">
                                     <FaPhoneAlt className="w-4 h-4" />
                                 </span>
-                                <div>
+                                <div className="min-w-0">
                                     <span className="block text-[10px] font-bold uppercase tracking-widest text-[#5B636A]">
                                         {pkg.price ? 'Starts From' : 'Call / WhatsApp'}
                                     </span>
-                                    <span className="font-serif text-base sm:text-lg font-bold text-[#C9644A] group-hover:underline">
+                                    <span className="block truncate font-serif text-sm sm:text-lg font-bold text-[#C9644A] group-hover:underline">
                                         {pkg.price ?? packagesData.contactPhone}
                                     </span>
                                 </div>
@@ -269,7 +269,7 @@ export default function PackageDetail() {
                                     value={formData.firstName}
                                     onChange={handleChange}
                                     placeholder="Your name"
-                                    className="w-full rounded-lg border border-[#D1D5DC] bg-[#F8F9F1]/90 px-3 py-2 text-sm text-[#0E1612] placeholder:text-slate-400 focus:outline-none focus:border-[#16261E]"
+                                    className="w-full rounded-lg border border-[#D1D5DC] bg-[#F8F9F1]/90 px-3 py-2 text-base sm:text-sm text-[#0E1612] placeholder:text-slate-400 focus:outline-none focus:border-[#16261E]"
                                 />
                             </div>
 
@@ -285,7 +285,7 @@ export default function PackageDetail() {
                                         value={formData.phone}
                                         onChange={handleChange}
                                         placeholder="Mobile number"
-                                        className="w-full rounded-lg border border-[#D1D5DC] bg-[#F8F9F1]/90 px-3 py-2 text-sm text-[#0E1612] placeholder:text-slate-400 focus:outline-none focus:border-[#16261E]"
+                                        className="w-full min-w-0 rounded-lg border border-[#D1D5DC] bg-[#F8F9F1]/90 px-3 py-2 text-base sm:text-sm text-[#0E1612] placeholder:text-slate-400 focus:outline-none focus:border-[#16261E]"
                                     />
                                 </div>
                                 <div>
@@ -298,7 +298,7 @@ export default function PackageDetail() {
                                         value={formData.email}
                                         onChange={handleChange}
                                         placeholder="Email address"
-                                        className="w-full rounded-lg border border-[#D1D5DC] bg-[#F8F9F1]/90 px-3 py-2 text-sm text-[#0E1612] placeholder:text-slate-400 focus:outline-none focus:border-[#16261E]"
+                                        className="w-full min-w-0 rounded-lg border border-[#D1D5DC] bg-[#F8F9F1]/90 px-3 py-2 text-base sm:text-sm text-[#0E1612] placeholder:text-slate-400 focus:outline-none focus:border-[#16261E]"
                                     />
                                 </div>
                             </div>
@@ -313,7 +313,7 @@ export default function PackageDetail() {
                                         name="travelDate"
                                         value={formData.travelDate}
                                         onChange={handleChange}
-                                        className="w-full rounded-lg border border-[#D1D5DC] bg-[#F8F9F1]/90 px-3 py-2 text-sm text-[#0E1612] focus:outline-none focus:border-[#16261E]"
+                                        className="w-full min-w-0 rounded-lg border border-[#D1D5DC] bg-[#F8F9F1]/90 px-3 py-2 text-base sm:text-sm text-[#0E1612] focus:outline-none focus:border-[#16261E]"
                                     />
                                 </div>
                                 <div>
@@ -324,7 +324,7 @@ export default function PackageDetail() {
                                         name="travelers"
                                         value={formData.travelers}
                                         onChange={handleChange}
-                                        className="w-full rounded-lg border border-[#D1D5DC] bg-[#F8F9F1]/90 px-3 py-2 text-sm text-[#0E1612] focus:outline-none focus:border-[#16261E]"
+                                        className="w-full min-w-0 rounded-lg border border-[#D1D5DC] bg-[#F8F9F1]/90 px-3 py-2 text-base sm:text-sm text-[#0E1612] focus:outline-none focus:border-[#16261E]"
                                     >
                                         {TRAVELER_OPTIONS.map((opt) => (
                                             <option key={opt} value={opt}>
@@ -345,7 +345,7 @@ export default function PackageDetail() {
                                     value={formData.message}
                                     onChange={handleChange}
                                     placeholder="Preferred gate, safari zone, or hotel category..."
-                                    className="w-full rounded-lg border border-[#D1D5DC] bg-[#F8F9F1]/90 px-3 py-2 text-sm text-[#0E1612] placeholder:text-slate-400 focus:outline-none focus:border-[#16261E]"
+                                    className="w-full rounded-lg border border-[#D1D5DC] bg-[#F8F9F1]/90 px-3 py-2 text-base sm:text-sm text-[#0E1612] placeholder:text-slate-400 focus:outline-none focus:border-[#16261E]"
                                 />
                             </div>
 
@@ -360,8 +360,8 @@ export default function PackageDetail() {
                 </div>
 
                 {/* SECTION 2: Dark Forest Overview Banner */}
-                <div className="bg-[#16261E] text-white rounded-2xl px-6 sm:px-8 py-6 sm:py-7">
-                    <h2 className="font-serif text-xl sm:text-2xl font-bold">
+                <div className="bg-[#16261E] text-white rounded-2xl px-4 sm:px-8 py-5 sm:py-7">
+                    <h2 className="font-serif text-lg sm:text-2xl font-bold leading-tight">
                         About {pkg.title}
                     </h2>
                     <p className="mt-2.5 text-sm sm:text-[15px] text-slate-200 leading-relaxed">
@@ -375,7 +375,7 @@ export default function PackageDetail() {
                         <span className="block text-[11px] font-bold uppercase tracking-widest text-[#5B636A]">
                             Day By Day
                         </span>
-                        <h2 className="mt-1 flex items-center gap-2.5 font-serif text-2xl sm:text-3xl font-bold text-[#0E1612]">
+                        <h2 className="mt-1 flex items-center gap-2.5 font-serif text-xl sm:text-3xl font-bold text-[#0E1612] leading-tight">
                             <span className="w-2.5 h-2.5 rounded-full bg-[#C9644A] shrink-0" />
                             <span>Day-by-Day Itinerary</span>
                         </h2>
@@ -395,12 +395,12 @@ export default function PackageDetail() {
                                     />
                                 </div>
 
-                                <div className="flex-1 p-5 sm:p-6 flex flex-col justify-center">
+                                <div className="flex-1 p-4 sm:p-6 flex flex-col justify-center">
                                     <div className="flex flex-wrap items-center gap-3">
                                         <span className="inline-flex items-center bg-[#16261E] text-[#F0B100] text-xs font-bold uppercase tracking-wider px-3 py-1 rounded-full shrink-0">
                                             Day {item.day}
                                         </span>
-                                        <h3 className="font-serif text-lg sm:text-xl font-bold text-[#0E1612]">
+                                        <h3 className="font-serif text-base sm:text-xl font-bold text-[#0E1612]">
                                             {item.title}
                                         </h3>
                                     </div>
@@ -427,11 +427,11 @@ export default function PackageDetail() {
                 </div>
 
                 {/* SECTION 4: What's Covered (Inclusions & Exclusions) */}
-                <div className="bg-white border border-[#D1D5DC] rounded-2xl p-6 sm:p-8">
+                <div className="bg-white border border-[#D1D5DC] rounded-2xl p-4 sm:p-8">
                     <span className="block text-[11px] font-bold uppercase tracking-widest text-[#5B636A]">
                         Package Overview
                     </span>
-                    <h2 className="mt-1 flex items-center gap-2.5 font-serif text-2xl sm:text-3xl font-bold text-[#0E1612] mb-6">
+                    <h2 className="mt-1 flex items-center gap-2.5 font-serif text-xl sm:text-3xl font-bold text-[#0E1612] mb-5 sm:mb-6">
                         <span className="w-2.5 h-2.5 rounded-full bg-[#C9644A] shrink-0" />
                         <span>What&apos;s Covered</span>
                     </h2>
@@ -480,9 +480,9 @@ export default function PackageDetail() {
                 </div>
 
                 {/* SECTION 5: Good to Know Strip */}
-                <div className="bg-[#EEF0CF] border border-[#DCE0B8] rounded-2xl p-6 sm:p-8 grid grid-cols-1 md:grid-cols-[240px_1fr] gap-4 items-start">
+                <div className="bg-[#EEF0CF] border border-[#DCE0B8] rounded-2xl p-4 sm:p-8 grid grid-cols-1 md:grid-cols-[240px_1fr] gap-4 items-start">
                     <div>
-                        <h2 className="font-serif text-2xl font-bold text-[#0E1612]">
+                        <h2 className="font-serif text-xl sm:text-2xl font-bold text-[#0E1612]">
                             Good to Know
                         </h2>
                         <p className="text-xs text-[#5B636A] mt-1">
