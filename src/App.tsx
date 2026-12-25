@@ -10,6 +10,7 @@ import Footer from "./components/Footer";
 import AboutUS from "./components/AboutUS";
 import PrivatePolicy from "./components/PrivatePolicy";
 import HotelDetailPage from "./pages/HotelDetailPage";
+import PackageDetail from "./components/PackageDetail";
 
 function App() {
   return (
@@ -19,6 +20,7 @@ function App() {
         <Route path="/" element={<Homepage />} />
         <Route path="/safari-booking" element={<SafariBooking />} />
         <Route path="/tour-packages" element={<TourPackages />} />
+        <Route path="/tour-packages/:slug" element={<PackageDetail />} />
         <Route path="/hotels" element={<HotelInKanha />} />
         <Route path="/hotels/:id" element={<HotelDetailPage />} />
         {/* <Route path="/pay-now" element={<PayNow />} /> */}

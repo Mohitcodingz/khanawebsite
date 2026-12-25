@@ -73,7 +73,7 @@ export default function TourPackages() {
                                             {pkg.title}
                                         </h2>
                                         <Link
-                                            to={`/tourPackages/${pkg.slug}`}
+                                            to={`/tour-packages/${pkg.slug}`}
                                             className="text-xs font-semibold text-[#163020] border-b border-[#F0B100] hover:text-[#C95F47] hover:border-[#C95F47] transition shrink-0"
                                         >
                                             Details
@@ -124,7 +124,7 @@ export default function TourPackages() {
                                     </div>
 
                                     <Link
-                                        to={`/tourPackages/${pkg.slug}`}
+                                        to={`/tour-packages/${pkg.slug}`}
                                         className="inline-flex items-center gap-1.5 bg-[#C95F47] hover:bg-[#A94B36] text-white text-xs sm:text-sm font-semibold px-4 py-2 rounded-[8px] transition shrink-0"
                                     >
                                         <span>View Package</span>

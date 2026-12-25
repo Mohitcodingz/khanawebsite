@@ -53,9 +53,9 @@ export default function Footer() {
                         <h3>Navigate</h3>
                         <ul>
                             <li><Link to="/">Home</Link></li>
-                            <li><Link to="/safariBooking">Online Safari Booking</Link></li>
-                            <li><Link to="/tourPackages">Tour Packages</Link></li>
-                            <li><Link to="/hotelInKanha">Safari Zones</Link></li>
+                            <li><Link to="/safari-booking">Online Safari Booking</Link></li>
+                            <li><Link to="/tour-packages">Tour Packages</Link></li>
+                            <li><Link to="/hotels">Hotels in Kanha</Link></li>
                         </ul>
                     </nav>
 
@@ -98,8 +98,8 @@ export default function Footer() {
                         Copyright © {new Date().getFullYear()} DESTINATION TOURISM All Rights Reserved.
                     </p>
                     <div className="flex flex-row gap-5">
-                        <Link to="/ContactUs">Contact Us</Link>
-                        <Link to="/aboutus">About Us</Link>
+                        <Link to="/contactUs">Contact Us</Link>
+                        <Link to="/aboutUs">About Us</Link>
                         <Link to="/privacyPolicy">Privacy &amp; Policy</Link>
                     </div>
                 </div>

@@ -2,19 +2,43 @@ import { useParams } from "react-router-dom";
 import { useState } from "react";
 import HotelsCard from "../data/HotelsCard.json";
 
+interface RoomType {
+  name: string;
+  price: string;
+  imageSrc: string;
+  features?: string[];
+}
+
+interface HotelData {
+  id: number;
+  title: string;
+  imageSrc: string;
+  imageAlt?: string;
+  rating: string | number;
+  gate: string;
+  amenities?: string[];
+  price: string;
+  about?: string;
+  roomTypes?: RoomType[];
+  facilities?: string[];
+  smallContent?: string;
+}
+
+const hotels = HotelsCard as unknown as HotelData[];
+
 export default function HotelDetailPage() {
   const { id } = useParams();
-  const hotel = HotelsCard.find((h) => String(h.id) === id) ?? HotelsCard[0];
+  const hotel = hotels.find((h) => String(h.id) === id) ?? hotels[0];
   const [showFullReadMore, setShowFullReadMore] = useState(false);
 
   // Use fields if added to JSON; fallback safe defaults
-  const roomTypes = (hotel as any).roomTypes ?? [];
-  const facilities: string[] = (hotel as any).facilities ?? hotel.amenities ?? [];
+  const roomTypes = hotel.roomTypes ?? [];
+  const facilities: string[] = hotel.facilities ?? hotel.amenities ?? [];
   const about: string =
-    (hotel as any).about ??
+    hotel.about ??
     `${hotel.title} offers a comfortable stay near ${hotel.gate}.`;
   const smallContent: string =
-    (hotel as any).smallContent ??
+    hotel.smallContent ??
     "Check-in 2 PM · Check-out 11 AM. Valid ID required. Safari bookings close 24h prior.";
 
   return (
@@ -128,7 +152,7 @@ export default function HotelDetailPage() {
       {/* 3. ROOM TYPES — orange blocks */}
       <section className="mx-auto mt-8 w-full max-w-6xl space-y-4 px-4 sm:px-6 lg:px-8">
         {roomTypes.length > 0 ? (
-          roomTypes.map((room: any, idx: number) => (
+          roomTypes.map((room, idx) => (
             <div
               key={idx}
               className="grid grid-cols-1 overflow-hidden rounded-2xl bg-[#FF5722] text-[#F0F2D5] shadow-xs sm:grid-cols-[240px_1fr]"
