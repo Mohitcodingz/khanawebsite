@@ -218,7 +218,7 @@ export default function PackageDetail() {
                             <img
                                 src={IMAGE_MAP[pkg.imageKey] ?? packageBanner}
                                 alt={pkg.title}
-                                className="w-full h-[220px] xs:h-[260px] sm:h-[380px] object-cover"
+                                className="w-full h-[220px] sm:h-[380px] object-cover"
                             />
                             <span className="absolute top-3 left-3 sm:top-4 sm:left-4 max-w-[calc(100%-1.5rem)] inline-flex items-center gap-1.5 bg-[#16261E]/90 text-white text-[11px] sm:text-xs font-semibold px-2.5 sm:px-3 py-1 rounded-full">
                                 <span className="text-[#F0B100] font-bold">{pkg.code}</span>

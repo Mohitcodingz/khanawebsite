@@ -18,7 +18,7 @@ export default function Footer() {
                                 target="_blank"
                                 rel="noopener noreferrer"
                                 aria-label="Open GST certificate PDF in a new tab"
-                                className="w-[125px] h-[152px] bg-white rounded-lg p-2 flex items-center justify-center overflow-hidden shadow-sm hover:opacity-95 transition"
+                                className="w-[105px] h-[128px] sm:w-[125px] sm:h-[152px] bg-white rounded-lg p-2 flex items-center justify-center overflow-hidden shadow-sm hover:opacity-95 transition"
                             >
                                 <img
                                     src={GstPreview}
@@ -33,7 +33,7 @@ export default function Footer() {
                                 target="_blank"
                                 rel="noopener noreferrer"
                                 aria-label="Open Udyam certificate PDF in a new tab"
-                                className="w-[125px] h-[152px] bg-white rounded-lg p-2 flex items-center justify-center overflow-hidden shadow-sm hover:opacity-95 transition"
+                                className="w-[105px] h-[128px] sm:w-[125px] sm:h-[152px] bg-white rounded-lg p-2 flex items-center justify-center overflow-hidden shadow-sm hover:opacity-95 transition"
                             >
                                 <img
                                     src={UdyamPreview}
@@ -93,11 +93,11 @@ export default function Footer() {
             </div>
 
             <div className="site-footer-bottom">
-                <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-row items-center justify-between">
+                <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
                     <p>
                         Copyright © {new Date().getFullYear()} DESTINATION TOURISM All Rights Reserved.
                     </p>
-                    <div className="flex flex-row gap-5">
+                    <div className="flex flex-wrap gap-x-5 gap-y-2">
                         <Link to="/contactUs">Contact Us</Link>
                         <Link to="/aboutUs">About Us</Link>
                         <Link to="/privacyPolicy">Privacy &amp; Policy</Link>

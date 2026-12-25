@@ -80,15 +80,15 @@ const EXPERIENCES: ExperienceCategory[] = [
 
 export default function ThingsToDo() {
     return (
-        <section className="max-w-8xl mx-auto px-35 py-8">
-            <div className="flex flex-col items-center justify-center font-bold py-8 w-full h-auto ">
-                <h1 className="text-[40px]">Things to Do in Kanha National Park</h1>
+        <section className="max-w-8xl mx-auto px-4 sm:px-8 lg:px-16 py-8">
+            <div className="flex flex-col items-center justify-center text-center font-bold py-6 sm:py-8 w-full h-auto ">
+                <h1 className="text-2xl sm:text-[40px] leading-tight">Things to Do in Kanha National Park</h1>
 
-                <p>Discover wildlife safaris, nature experiences and local culture around Kanha.</p>
+                <p className="mt-2 text-sm sm:text-base font-normal">Discover wildlife safaris, nature experiences and local culture around Kanha.</p>
             </div>
             <div className="bg-white rounded-xl border border-slate-200 shadow-sm overflow-hidden">
                 {/* Table Header */}
-                <div className="grid grid-cols-1 md:grid-cols-[30%_70%] bg-[#EEF0CF] text-black text-sm font-semibold px-6 py-4">
+                <div className="grid grid-cols-1 md:grid-cols-[30%_70%] bg-[#EEF0CF] text-black text-sm font-semibold px-4 sm:px-6 py-4">
                     <div>Experience Category</div>
                     <div className="hidden md:block">Activities &amp; Highlights</div>
                 </div>
@@ -100,7 +100,7 @@ export default function ThingsToDo() {
                         return (
                             <div
                                 key={item.category}
-                                className={`grid grid-cols-1 md:grid-cols-[30%_70%] gap-4 px-6 py-6 items-start ${idx % 2 === 1 ? 'bg-[#F5F7F5]' : 'bg-white'
+                                className={`grid grid-cols-1 md:grid-cols-[30%_70%] gap-4 px-4 sm:px-6 py-6 items-start ${idx % 2 === 1 ? 'bg-[#F5F7F5]' : 'bg-white'
                                     }`}
                             >
                                 {/* Category Column */}
